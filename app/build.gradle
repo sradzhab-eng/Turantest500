@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'yandex.auto.settings'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'yandex.auto.settings'
+        minSdk 23
+        targetSdk 30
+        versionCode 3
+        versionName '3.0-cluster'
+    }
+}
